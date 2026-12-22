@@ -1,4 +1,4 @@
-const STORES = {"athlete-analysis-tracker-4a54bc5591bf":["models/pose_landmarker_heavy.task","wasm/vision_wasm_internal.js","wasm/vision_wasm_internal.wasm"],"athlete-analysis-app-ac028ba23b10":["./","assets/index-BlgA5vQk.js","assets/index-CA-nevLp.css","icons/180.png","icons/192.png","icons/512.png","manifest.webmanifest"]};
+const STORES = {"athlete-analysis-tracker-4a54bc5591bf":["models/pose_landmarker_heavy.task","wasm/vision_wasm_internal.js","wasm/vision_wasm_internal.wasm"],"athlete-analysis-app-ea0551dbb30c":["./","assets/index-DZ_nbz9N.js","assets/index-Cw3ZCyE_.css","icons/180.png","icons/192.png","icons/512.png","manifest.webmanifest"]};
 self.addEventListener('install', (e) => {
   self.skipWaiting();
   e.waitUntil((async () => {
