@@ -1,11 +1,11 @@
 {
   "name": "Athlete Analysis",
   "short_name": "Athlete",
-  "description": "Compare how an athlete moves with a standard, from video.",
+  "description": "Compare how an athlete moves with a standard, from video. By Bostonian Sports Co.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#111214",
+  "background_color": "#f2ecdc",
   "theme_color": "#111214",
   "icons": [
     {
